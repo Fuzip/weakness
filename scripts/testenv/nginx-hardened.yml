@@ -1,0 +1,7 @@
+name: nginx-hardened
+
+services:
+  app:
+    image: nginxinc/nginx-unprivileged:1.27-alpine
+    labels:
+      weakness.app: hardened-nginx

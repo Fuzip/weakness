@@ -1,0 +1,8 @@
+bin
+data
+certs
+config.yaml
+scripts
+.git
+frontend/node_modules
+web/dist

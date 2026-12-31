@@ -1,0 +1,544 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.7",
+ "serialNumber": "urn:uuid:8d8f9870-147c-4d34-b541-9c9276d587fb",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-11-20T15:34:12+00:00",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "manufacturer": {
+      "name": "Aqua Security Software Ltd."
+     },
+     "group": "aquasecurity",
+     "name": "trivy",
+     "version": "0.76.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:oci/frankenphp@sha256:6e6dbe19b69922a79d0f6208619067417fc0920557419eba0de4039c056cf2c0?arch=amd64&repository_url=index.docker.io%2Fdunglas%2Ffrankenphp",
+   "type": "container",
+   "name": "dunglas/frankenphp:1-php8.4",
+   "purl": "pkg:oci/frankenphp@sha256:6e6dbe19b69922a79d0f6208619067417fc0920557419eba0de4039c056cf2c0?arch=amd64&repository_url=index.docker.io%2Fdunglas%2Ffrankenphp",
+   "properties": [
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:0be2c1ceafea6ea77d3a02bfcdebc8d5153edd4c391dd44dda1e00a69af31e61"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:1599e6d40373fac9c257612b658b3670248777f5e28e225503fef683198df764"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:23fb50fad264332523d1f1c91b18af25a5be84ee812f3e48f34619da45f8a85c"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:37b65d642d05a56fc98040db537eff911280b4f647856b1f4d3a106e6cf22ade"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:3a6c600cfa1d885123e6d3088babdf1d57432f169cf0cf0313a45f17d2abcf7b"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:4a778e0c00dd8715258e83bd5082fde40e1ec30fcd74419a36162e45b347e66c"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:5a26a83e4959f4fad7451ba3d65b0c7b2d61d3e0fea57e9efe24e170c7d45fd7"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:6a9eb078cc24226b8127c3ad88a3e79e8248e538ca7ca8d481b7b191231ed401"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:73b00b6db43aa14504f0905cb4385ecc7e0e2799e605281631029dfdf483eb87"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:7d2d8e26eb99ba6a45264a63d39f7650132cdfdc0989afbffa5c9fb14b4224e0"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:83b608ff816d12bf8368910f1a09803e60cdce4be5447e3eff7c4f8d7ca07c8d"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:91f19e429b829e1d936c656d3ee0096728276a3b7cccb2bc9d4385cb531e0b45"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:c993ecfe09821b57d0f93cc4ab834f132ee7643d5e83780983b65efad52c329f"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:cba9baf2fc199d91a335975c10518b4b8f415fd2f9358cde38cfcb39835da0ca"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:ceb8f82ff830709f4c47095172f94c37a4b986da3b49dc002f6da31a416c28e9"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:d1f66834a93d1be0d0489fe247e28420c2b78359a49ae12480b498e84d8bb030"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:dd57f90311a2567b55ff22eeacff1602fd04ad7566e315957731359eab173b90"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:e31d04a6a1b08157ec275b336ad5c9ba16727cec346ea1992229540e88b0bd9e"
+    },
+    {
+     "name": "aquasecurity:trivy:DiffID",
+     "value": "sha256:ff3cd4e918381a5907c527d3b9fba1533ef357823ae8cb5c69946e5410e9dd19"
+    },
+    {
+     "name": "aquasecurity:trivy:ImageID",
+     "value": "sha256:6e6dbe19b69922a79d0f6208619067417fc0920557419eba0de4039c056cf2c0"
+    },
+    {
+     "name": "aquasecurity:trivy:Labels:org.opencontainers.image.created",
+     "value": "2026-11-19T16:30:50Z"
+    },
+    {
+     "name": "aquasecurity:trivy:Labels:org.opencontainers.image.description",
+     "value": "The modern PHP app server"
+    },
+    {
+     "name": "aquasecurity:trivy:Labels:org.opencontainers.image.licenses",
+     "value": "MIT"
+    },
+    {
+     "name": "aquasecurity:trivy:Labels:org.opencontainers.image.revision",
+     "value": "6775138789d2d0b834b6447cdc3e56b383fd651d"
+    },
+    {
+     "name": "aquasecurity:trivy:Labels:org.opencontainers.image.source",
+     "value": "https://github.com/php/frankenphp"
+    },
+    {
+     "name": "aquasecurity:trivy:Labels:org.opencontainers.image.title",
+     "value": "FrankenPHP"
+    },
+    {
+     "name": "aquasecurity:trivy:Labels:org.opencontainers.image.url",
+     "value": "https://frankenphp.dev"
+    },
+    {
+     "name": "aquasecurity:trivy:Labels:org.opencontainers.image.vendor",
+     "value": "K\u00e9vin Dunglas"
+    },
+    {
+     "name": "aquasecurity:trivy:Labels:org.opencontainers.image.version",
+     "value": "v1.13.6"
+    },
+    {
+     "name": "aquasecurity:trivy:Reference",
+     "value": "dunglas/frankenphp:1-php8.4"
+    },
+    {
+     "name": "aquasecurity:trivy:RepoDigest",
+     "value": "dunglas/frankenphp@sha256:6e6dbe19b69922a79d0f6208619067417fc0920557419eba0de4039c056cf2c0"
+    },
+    {
+     "name": "aquasecurity:trivy:RepoTag",
+     "value": "dunglas/frankenphp:1-php8.4"
+    },
+    {
+     "name": "aquasecurity:trivy:SchemaVersion",
+     "value": "2"
+    },
+    {
+     "name": "aquasecurity:trivy:Size",
+     "value": "611128832"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "2cacde7c-0749-48b5-b4d5-d0eaba5664bf",
+   "type": "operating-system",
+   "name": "debian",
+   "version": "13.7",
+   "properties": [
+    {
+     "name": "aquasecurity:trivy:Class",
+     "value": "os-pkgs"
+    },
+    {
+     "name": "aquasecurity:trivy:Type",
+     "value": "debian"
+    }
+   ]
+  },
+  {
+   "bom-ref": "90dffb29-505e-4f03-a9e5-64a31c5dc94d",
+   "type": "application",
+   "name": "usr/local/bin/frankenphp",
+   "properties": [
+    {
+     "name": "aquasecurity:trivy:Class",
+     "value": "lang-pkgs"
+    },
+    {
+     "name": "aquasecurity:trivy:Type",
+     "value": "gobinary"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:deb/debian/libc6@2.41-12%2Bdeb13u4?arch=amd64&distro=debian-13.7",
+   "type": "library",
+   "supplier": {
+    "name": "GNU Libc Maintainers <debian-glibc@lists.debian.org>"
+   },
+   "name": "libc6",
+   "version": "2.41-12+deb13u4",
+   "licenses": [
+    {
+     "license": {
+      "id": "LGPL-2.1-or-later"
+     }
+    },
+    {
+     "license": {
+      "id": "LGPL-2.0-or-later"
+     }
+    },
+    {
+     "license": {
+      "name": "LGPL-2.1-or-later WITH link-exception"
+     }
+    },
+    {
+     "license": {
+      "id": "LGPL-3.0-or-later"
+     }
+    },
+    {
+     "license": {
+      "id": "GPL-2.0-or-later"
+     }
+    },
+    {
+     "license": {
+      "name": "GPL-2.0-or-later WITH link-exception"
+     }
+    },
+    {
+     "license": {
+      "id": "GPL-2.0-only"
+     }
+    },
+    {
+     "license": {
+      "id": "GPL-3.0-or-later"
+     }
+    },
+    {
+     "license": {
+      "id": "FSFAP"
+     }
+    },
+    {
+     "license": {
+      "name": "Carnegie"
+     }
+    },
+    {
+     "license": {
+      "name": "Inner-Net"
+     }
+    },
+    {
+     "license": {
+      "name": "MIT-like-Lord"
+     }
+    },
+    {
+     "license": {
+      "name": "BSD-like-Spencer"
+     }
+    },
+    {
+     "license": {
+      "name": "PCRE"
+     }
+    },
+    {
+     "license": {
+      "name": "BSD-3-clause-Carnegie"
+     }
+    },
+    {
+     "license": {
+      "id": "Unicode-DFS-2016"
+     }
+    },
+    {
+     "license": {
+      "id": "BSL-1.0"
+     }
+    },
+    {
+     "license": {
+      "id": "SunPro"
+     }
+    },
+    {
+     "license": {
+      "name": "CORE-MATH"
+     }
+    },
+    {
+     "license": {
+      "name": "BSD-3-clause-Berkeley"
+     }
+    },
+    {
+     "license": {
+      "name": "BSD-3-clause-WIDE"
+     }
+    },
+    {
+     "license": {
+      "id": "BSD-2-Clause"
+     }
+    },
+    {
+     "license": {
+      "name": "BSD-3-clause-Oracle"
+     }
+    },
+    {
+     "license": {
+      "name": "DEC"
+     }
+    },
+    {
+     "license": {
+      "name": "IBM"
+     }
+    },
+    {
+     "license": {
+      "id": "ISC"
+     }
+    },
+    {
+     "license": {
+      "name": "Univ-Coimbra"
+     }
+    },
+    {
+     "license": {
+      "name": "public-domain"
+     }
+    },
+    {
+     "license": {
+      "id": "GPL-3.0-only"
+     }
+    },
+    {
+     "license": {
+      "id": "LGPL-2.0-only"
+     }
+    },
+    {
+     "license": {
+      "id": "LGPL-2.1-only"
+     }
+    },
+    {
+     "license": {
+      "id": "LGPL-3.0-only"
+     }
+    }
+   ],
+   "purl": "pkg:deb/debian/libc6@2.41-12%2Bdeb13u4?arch=amd64&distro=debian-13.7",
+   "properties": [
+    {
+     "name": "aquasecurity:trivy:LayerDiffID",
+     "value": "sha256:dd57f90311a2567b55ff22eeacff1602fd04ad7566e315957731359eab173b90"
+    },
+    {
+     "name": "aquasecurity:trivy:LayerDigest",
+     "value": "sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgID",
+     "value": "libc6@2.41-12+deb13u4"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgType",
+     "value": "debian"
+    },
+    {
+     "name": "aquasecurity:trivy:SrcName",
+     "value": "glibc"
+    },
+    {
+     "name": "aquasecurity:trivy:SrcRelease",
+     "value": "12+deb13u4"
+    },
+    {
+     "name": "aquasecurity:trivy:SrcVersion",
+     "value": "2.41"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64&distro=debian-13.7",
+   "type": "library",
+   "supplier": {
+    "name": "Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>"
+   },
+   "name": "openssl",
+   "version": "3.5.7-1~deb13u3",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    },
+    {
+     "license": {
+      "id": "Artistic-2.0"
+     }
+    },
+    {
+     "license": {
+      "id": "GPL-1.0-or-later"
+     }
+    },
+    {
+     "license": {
+      "id": "GPL-1.0-only"
+     }
+    }
+   ],
+   "purl": "pkg:deb/debian/openssl@3.5.7-1~deb13u3?arch=amd64&distro=debian-13.7",
+   "properties": [
+    {
+     "name": "aquasecurity:trivy:LayerDiffID",
+     "value": "sha256:6a9eb078cc24226b8127c3ad88a3e79e8248e538ca7ca8d481b7b191231ed401"
+    },
+    {
+     "name": "aquasecurity:trivy:LayerDigest",
+     "value": "sha256:02e0ef4145e4cf791df3976bba0407dee45f0e7b05eb6e01c46ec56dc053bd46"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgID",
+     "value": "openssl@3.5.7-1~deb13u3"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgType",
+     "value": "debian"
+    },
+    {
+     "name": "aquasecurity:trivy:SrcName",
+     "value": "openssl"
+    },
+    {
+     "name": "aquasecurity:trivy:SrcRelease",
+     "value": "1~deb13u3"
+    },
+    {
+     "name": "aquasecurity:trivy:SrcVersion",
+     "value": "3.5.7"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/caddyserver/caddy/v2@v2.11.9",
+   "type": "library",
+   "name": "github.com/caddyserver/caddy/v2",
+   "version": "v2.11.9",
+   "purl": "pkg:golang/github.com/caddyserver/caddy/v2@v2.11.9",
+   "properties": [
+    {
+     "name": "aquasecurity:trivy:LayerDiffID",
+     "value": "sha256:cba9baf2fc199d91a335975c10518b4b8f415fd2f9358cde38cfcb39835da0ca"
+    },
+    {
+     "name": "aquasecurity:trivy:LayerDigest",
+     "value": "sha256:ba21415c2c288a20a2e382a173da21f7fdbc8f7a43cd9ae82d972f1e10a6a6ab"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgID",
+     "value": "github.com/caddyserver/caddy/v2@v2.11.9"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgType",
+     "value": "gobinary"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/github.com/dunglas/frankenphp/caddy@v0.0.0-20261119163050-6775138789d2",
+   "type": "library",
+   "name": "github.com/dunglas/frankenphp/caddy",
+   "version": "v0.0.0-20261119163050-6775138789d2",
+   "purl": "pkg:golang/github.com/dunglas/frankenphp/caddy@v0.0.0-20261119163050-6775138789d2",
+   "properties": [
+    {
+     "name": "aquasecurity:trivy:LayerDiffID",
+     "value": "sha256:cba9baf2fc199d91a335975c10518b4b8f415fd2f9358cde38cfcb39835da0ca"
+    },
+    {
+     "name": "aquasecurity:trivy:LayerDigest",
+     "value": "sha256:ba21415c2c288a20a2e382a173da21f7fdbc8f7a43cd9ae82d972f1e10a6a6ab"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgID",
+     "value": "github.com/dunglas/frankenphp/caddy@v0.0.0-20261119163050-6775138789d2"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgType",
+     "value": "gobinary"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:golang/stdlib@v1.27.4",
+   "type": "library",
+   "name": "stdlib",
+   "version": "v1.27.4",
+   "purl": "pkg:golang/stdlib@v1.27.4",
+   "properties": [
+    {
+     "name": "aquasecurity:trivy:LayerDiffID",
+     "value": "sha256:cba9baf2fc199d91a335975c10518b4b8f415fd2f9358cde38cfcb39835da0ca"
+    },
+    {
+     "name": "aquasecurity:trivy:LayerDigest",
+     "value": "sha256:ba21415c2c288a20a2e382a173da21f7fdbc8f7a43cd9ae82d972f1e10a6a6ab"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgID",
+     "value": "stdlib@v1.27.4"
+    },
+    {
+     "name": "aquasecurity:trivy:PkgType",
+     "value": "gobinary"
+    }
+   ]
+  }
+ ],
+ "vulnerabilities": []
+}

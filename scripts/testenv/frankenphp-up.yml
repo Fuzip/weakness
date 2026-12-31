@@ -1,0 +1,10 @@
+name: frankenphp-up
+
+services:
+  app:
+    image: dunglas/frankenphp:1.14-php8.6
+
+  db:
+    image: postgres:19-alpine
+    environment:
+      POSTGRES_PASSWORD: test

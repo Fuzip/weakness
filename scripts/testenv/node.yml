@@ -1,0 +1,7 @@
+name: node
+
+services:
+  app:
+    image: node:22-alpine
+    labels:
+      weakness.app: node-app

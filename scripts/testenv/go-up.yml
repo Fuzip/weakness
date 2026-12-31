@@ -1,0 +1,7 @@
+name: go-up
+
+services:
+  app:
+    image: golang:1.27-alpine
+    labels:
+      weakness.app: go-up-app

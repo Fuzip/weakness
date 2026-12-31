@@ -1,0 +1,7 @@
+name: go
+
+services:
+  app:
+    image: golang:1.25-alpine
+    labels:
+      weakness.app: go-app

@@ -1,0 +1,10 @@
+name: frankenphp
+
+services:
+  app:
+    image: dunglas/frankenphp:1-php8.4
+
+  db:
+    image: postgres:13-alpine
+    environment:
+      POSTGRES_PASSWORD: test

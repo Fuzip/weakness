@@ -1,0 +1,19 @@
+/bin/
+/data/
+/certs/
+config.yaml
+scripts/testenv/hosts.yaml
+scripts/testenv/certs/
+scripts/testenv/data/
+
+# Frontend
+frontend/node_modules/
+.idea/
+!.idea/runConfigurations/
+.idea/runConfigurations/*
+!.idea/runConfigurations/weakness.xml
+.DS_Store
+
+# Built frontend, embedded in the binary. .gitkeep keeps go:embed valid on a fresh checkout.
+web/dist/*
+!web/dist/.gitkeep
